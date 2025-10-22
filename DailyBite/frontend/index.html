@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DailyBite Task Manager</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <h2 class="text-center mb-4">📝 DailyBite Task Manager</h2>
+
+    <!-- Create Task Form -->
+    <div class="card p-4 mb-4 shadow-sm">
+      <h5>Add New Task</h5>
+      <form id="taskForm">
+        <div class="row mb-2">
+          <div class="col-md-6">
+            <label>Title</label>
+            <input type="text" id="title" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label>Priority</label>
+            <select id="priority" class="form-select">
+              <option value="LOW">LOW</option>
+              <option value="MEDIUM">MEDIUM</option>
+              <option value="HIGH">HIGH</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row mb-2">
+          <div class="col-md-6">
+            <label>Status</label>
+            <select id="status" class="form-select">
+              <option value="TODO">TODO</option>
+              <option value="DONE">DONE</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label>Due Date</label>
+            <input type="date" id="dueDate" class="form-control" required>
+          </div>
+        </div>
+
+        <div class="mb-2">
+          <label>Description</label>
+          <textarea id="description" class="form-control" rows="2" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+    </div>
+
+    <!-- Task List -->
+    <div class="card p-4 shadow-sm">
+      <h5>All Tasks</h5>
+      <table class="table table-bordered mt-3">
+        <thead class="table-light">
+          <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Due Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="taskTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

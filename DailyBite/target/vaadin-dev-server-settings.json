@@ -1,0 +1,18 @@
+{
+  "frontendFolder": "D:/DailyBite/./src/main/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "D:/DailyBite/./src/main/frontend/generated/jar-resources",
+  "staticOutput": "D:/DailyBite/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "D:\\DailyBite\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "D:\\DailyBite\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "D:/DailyBite/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "D:/DailyBite/target/dev-bundle/config",
+  "i18nOutput": "target/classes/vaadin-i18n",
+  "jarResourcesFolder": "D:/DailyBite/./src/main/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "D:\\DailyBite\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
